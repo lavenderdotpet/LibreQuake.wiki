@@ -3,7 +3,7 @@ To locally build LibreQuake you will need the following tools available
 - Python3 - https://www.python.org/downloads/
 - Qpakman - https://github.com/bunder/qpakman
 - Fteqcc - https://www.fteqcc.org
-- Ericsw tools - https://github.com/ericwa/ericw-tools
+- Ericw tools - https://github.com/ericwa/ericw-tools
 
 Make sure all the tools are available in your PATH <https://en.wikipedia.org/wiki/PATH_(variable)> and can be called from anywhere
 
